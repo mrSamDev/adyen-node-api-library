@@ -1,8 +1,8 @@
 {
   "service": "checkout",
   "project": "node",
-  "generatedAt": "2026-07-13T09:45:25Z",
-  "openapiCommitSha": "334900842b135eb9fc1a17afebd46a4f07793aec",
-  "automationCommitSha": "5d4b281c0c2fc1bf24530386ae54ce50888f6ae4",
-  "libraryCommitSha": "378939eea344043a2d17f4717865ff5b35abc05d"
+  "generatedAt": "2026-08-07T15:19:24Z",
+  "openapiCommitSha": "3a16b41f17d1bda097a8e25cfe3646f4af2042ec",
+  "automationCommitSha": "09e65f31d70416e30f8464ec7cf29e94eda443fc",
+  "libraryCommitSha": "5e3ec4d268a49592ae58366a51bad7473aaf5459"
 }
